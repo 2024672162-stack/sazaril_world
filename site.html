@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf6fd">
+  <title>Sazaril | The World of Sazaril</title>
+  <meta name="description" content="A personal digital experience introducing Sazaril, his journey, skills, goals and memories.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <nav aria-label="Main navigation">
+    <a href="#top" class="on" aria-label="Welcome">Hello</a>
+    <a href="#about">Get to know me</a>
+    <a href="#mood">My mood</a>
+    <a href="#experience">My journey</a>
+    <a href="#goals">My goals</a>
+    <a href="#skills">My skills</a>
+    <a href="#museum">My little museum</a>
+    <a href="#gallery">Memories</a>
+    <a href="#fun">Fun corner</a>
+    <a href="#connect">Say hello</a>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div>
+    <div class="wrap hero-content">
+      <span class="hello enter">Hey there, welcome to my little world!</span>
+      <h1 class="enter">I’m <span class="gold-text">SAZARIL</span></h1>
+      <p class="enter">More than a name. A collection of memories, lessons, ambitions and unfinished chapters.</p>
+      <div class="actions enter">
+        <a class="btn gold" href="#about">Explore my world</a>
+        <a class="btn ghost" href="#connect">Say hello</a>
+      </div>
+      <button class="secret-trigger" id="secretTrigger" type="button" aria-label="Reveal a little secret">✦</button>
+      <p class="secret-message" id="secretMessage" hidden>Small reminder: the best parts of a person are not always visible at first glance. Thanks for exploring mine.</p>
+    </div>
+    <a class="scroll-cue" href="#about" aria-label="Scroll to about section">Scroll to explore <span>↓</span></a>
+  </header>
+
+  <main id="main">
+    <section id="about">
+      <div class="wrap">
+        <p class="eyebrow rv">The person behind the page</p>
+        <h2 class="rv">A little <span class="gold-text">about me</span></h2>
+        <p class="lead rv">A quick introduction before we get into the stories.</p>
+        <div class="about">
+          <article class="card rv">
+            <dl class="facts">
+              <div><dt>Full name</dt><dd>Muhammad Sazaril Bin Shahrul Hidayat</dd></div>
+              <div><dt>Known as</dt><dd>Saza</dd></div>
+              <div><dt>From</dt><dd>Selangor, Malaysia<small>Grew up around Subang Perdana</small></dd></div>
+              <div><dt>Education</dt><dd>Diploma in Information Management<small>Universiti Teknologi MARA (UiTM) · 2024–2027</small></dd></div>
+              <div><dt>A few words</dt><dd>Easy-going, curious and always learning.</dd></div>
+            </dl>
+          </article>
+          <article class="card song-card rv">
+            <p class="label">A song that has been on repeat</p>
+            <h3 class="song-title">New Person, Same Old Mistakes</h3>
+            <p class="muted">Tame Impala </p>
+            <iframe title="You Right by Doja Cat and The Weeknd on Spotify" style="border-radius:16px" src="https://open.spotify.com/embed/track/52ojopYMUzeNcudsoz7O9D" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            <p class="tiny-note">Music is one of my favourite ways to enjoy the present moment.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="mood" class="mood">
+      <div class="wrap">
+        <p class="eyebrow rv">A small pause</p>
+        <h2 class="rv">Daily emotion <span class="gold-text">corner</span></h2>
+        <p class="lead rv">Choose the mood you are in and get a little reminder for today.</p>
+        <div class="moods rv" id="moods" role="group" aria-label="Choose a mood">
+          <button class="chip" data-m="happy" aria-pressed="false">😄 Happy</button>
+          <button class="chip" data-m="calm" aria-pressed="false">😌 Calm</button>
+          <button class="chip" data-m="tired" aria-pressed="false">😴 Tired</button>
+          <button class="chip" data-m="fire" aria-pressed="false">🔥 Motivated</button>
+          <button class="chip" data-m="down" aria-pressed="false">🌧️ A bit down</button>
+        </div>
+        <div class="card quote-card rv">
+          <span class="label">A thought for your day</span>
+          <blockquote id="quote" aria-live="polite">Pick a mood to begin.</blockquote>
+          <button class="again" id="again" type="button">Show me another</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <p class="eyebrow rv">The chapters so far</p>
+        <h2 class="rv">My <span class="gold-text">journey</span></h2>
+        <p class="lead rv">Different places and responsibilities have helped shape the person I am becoming.</p>
+        <div class="cols">
+          <article class="card rv">
+            <h3>University involvement</h3>
+            <ul class="tl">
+              <li><time>2025–2026</time><b>President</b><p>ESPORT REMBAU GAMERS (ESRG)</p></li>
+              <li><time>2026</time><b>Head of Bureau</b><p>UiTM N9 Esports Fest 2026: Tekken 8 (Male)</p></li>
+              <li><time>2026</time><b>PTAR Shah Alam Volunteering Project</b><p>Uploading book-cover images into the PERMATA system.</p></li>
+            </ul>
+          </article>
+          <article class="card rv">
+            <h3>Work experience</h3>
+            <ul class="tl">
+              <li><time>2023–Present</time><b>Content Creator · TikTok Shop</b><p>My first experience exploring digital marketing and online content.</p></li>
+              <li><time>2025</time><b>Tearista · Tealive</b><p>Handling customer orders, POS transactions and daily service routines.</p></li>
+              <li><time>2026</time><b>Industrial Trainee · ILD UiTM Bandar Enstek</b><p>Gaining practical experience in administrative support, records, data entry and event preparation.</p></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="goals" class="mood">
+      <div class="wrap">
+        <p class="eyebrow rv">Where I hope to go</p>
+        <h2 class="rv">My goals &amp; <span class="gold-text">aspirations</span></h2>
+        <p class="lead rv">I do not have every step figured out, but I know the direction I want to grow towards.</p>
+        <div class="goal-grid">
+          <article class="card goal-card rv"><span class="goal-icon">🎓</span><h3>Academic goals</h3><p>Maintain a strong academic record, keep working towards the Dean’s List and make the most of my time at UiTM.</p></article>
+          <article class="card goal-card rv"><span class="goal-icon">💼</span><h3>Career ambitions</h3><p>Build a career where I can use information management, digital skills and communication to make work more organised and useful.</p></article>
+          <article class="card goal-card rv"><span class="goal-icon">🌱</span><h3>Personal development</h3><p>Become more confident, disciplined and independent while staying open to feedback and new experiences.</p></article>
+          <article class="card goal-card rv"><span class="goal-icon">🚀</span><h3>Things I hope to achieve</h3><p>Travel to new places, take on meaningful projects, learn new skills and create work that I can be proud of.</p></article>
+        </div>
+        <article class="success-card rv">
+          <p class="eyebrow">My definition of success</p>
+          <blockquote>“Success is being able to look back with gratitude, live today with purpose and keep moving forward without losing who I am.”</blockquote>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <p class="eyebrow rv">What I have been building</p>
+        <h2 class="rv">Skills &amp; <span class="gold-text">abilities</span></h2>
+        <p class="lead rv">These are skills I have developed through coursework, university activities, work and industrial training.</p>
+        <div class="skill-layout">
+          <article class="card rv">
+            <h3>Digital &amp; office skills</h3>
+            <div class="skill-list">
+              <div class="skill-item"><div class="skill-heading"><span>Microsoft Word</span><span>Document preparation</span></div><div class="skill-track"><span style="--level:88%"></span></div></div>
+              <div class="skill-item"><div class="skill-heading"><span>Microsoft Excel</span><span>Data entry &amp; basic charts</span></div><div class="skill-track"><span style="--level:78%"></span></div></div>
+              <div class="skill-item"><div class="skill-heading"><span>Microsoft PowerPoint</span><span>Slides &amp; presentations</span></div><div class="skill-track"><span style="--level:84%"></span></div></div>
+              <div class="skill-item"><div class="skill-heading"><span>Digital &amp; information management</span><span>Files, records &amp; data</span></div><div class="skill-track"><span style="--level:80%"></span></div></div>
+            </div>
+            <p class="tiny-note">The bars are personal visual estimates, not formal test scores.</p>
+          </article>
+          <article class="card rv">
+            <h3>People &amp; practical skills</h3>
+            <div class="ability-grid">
+              <div><span>💬</span><b>Communication</b><p>Sharing information clearly and communicating with different people.</p></div>
+              <div><span>🤝</span><b>Teamwork</b><p>Working with others, supporting tasks and contributing to shared goals.</p></div>
+              <div><span>🎤</span><b>Event management</b><p>Helping with event preparation, coordination and emcee duties.</p></div>
+              <div><span>🧩</span><b>Problem-solving</b><p>Learning new tools, asking questions and finding practical ways to complete tasks.</p></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="museum" class="museum-section">
+      <div class="wrap">
+        <p class="eyebrow rv">Small things, big meaning</p>
+        <h2 class="rv">The personal <span class="gold-text">museum</span></h2>
+        <p class="lead rv">Every object represents a little part of my story. Select one to reveal what it means.</p>
+        <div class="museum-grid rv">
+          <button class="museum-object" type="button" data-title="The history book" data-story="History has always been one of my favourite subjects. I enjoy reading about the past because every record has a story and every story helps us understand the present."><span>📚</span><b>A book</b><small>Curiosity &amp; history</small></button>
+          <button class="museum-object" type="button" data-title="The headphones" data-story="Music is part of my everyday life. It gives ordinary moments a soundtrack and helps me enjoy the present, whatever the day brings."><span>🎧</span><b>Headphones</b><small>Music &amp; moments</small></button>
+          <button class="museum-object" type="button" data-title="The student card" data-story="My student identity represents the lessons, assignments, friendships and experiences that continue to shape my university journey."><span>🎓</span><b>Student life</b><small>Learning &amp; growth</small></button>
+          <button class="museum-object" type="button" data-title="The event pass" data-story="University events taught me that teamwork, preparation and communication matter. Every role, big or small, is a chance to learn."><span>🎟️</span><b>Event pass</b><small>Leadership &amp; teamwork</small></button>
+          <button class="museum-object" type="button" data-title="The camera" data-story="Photographs help keep moments that might otherwise fade. I like the idea that a simple picture can bring back a whole experience."><span>📷</span><b>A photograph</b><small>Memories &amp; people</small></button>
+          <button class="museum-object" type="button" data-title="The open notebook" data-story="I am still learning, still setting goals and still figuring out what comes next. The notebook is a reminder that my story is not finished."><span>📓</span><b>Open notebook</b><small>Plans &amp; possibilities</small></button>
+        </div>
+        <div class="museum-story card" id="museumStory" aria-live="polite"><span class="label">Museum note</span><h3 id="museumTitle">Choose an object</h3><p id="museumText">Its story will appear here.</p></div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <p class="eyebrow rv">A few captured moments</p>
+        <h2 class="rv">The <span class="gold-text">gallery</span></h2>
+        <p class="lead rv">A quiet corner for the small moments worth holding onto capturing the warmth of ordinary days, fleeting light, and the stories tucked between them.</p>
+        <div class="stage rv" id="stage" aria-roledescription="carousel" aria-label="Photo gallery">
+          <button class="arrow prev" type="button" aria-label="Previous photo">‹</button>
+          <button class="arrow next" type="button" aria-label="Next photo">›</button>
+        </div>
+        <div class="dots" id="dots" aria-label="Choose a photo"></div>
+        <div class="tools">
+          <button class="btn gold" id="add" type="button">Add photos</button>
+          <button class="btn ghost" id="clear" type="button">Remove all photos</button>
+        </div>
+        <input type="file" id="pick" accept="image/jpeg,image/png,image/webp" multiple hidden>
+        <p class="note" id="note" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="fun" class="mood">
+      <div class="wrap">
+        <p class="eyebrow rv">Let's make this interactive</p>
+        <h2 class="rv">The fun <span class="gold-text">corner</span></h2>
+        <p class="lead rv">Flip a card, take a quick quiz or open a letter to my future self.</p>
+        <div class="flips rv">
+          <button class="flip" type="button" aria-expanded="false"><span class="face front">🍜 My comfort food?</span><span class="face back">Asam Pedas. </span></button>
+          <button class="flip" type="button" aria-expanded="false"><span class="face front">🎬 A movie I can rewatch?</span><span class="face back">One day. </span></button>
+          <button class="flip" type="button" aria-expanded="false"><span class="face front">🌍 Dream destination?</span><span class="face back">Somewhere new, full of stories.</span></button>
+          <button class="flip" type="button" aria-expanded="false"><span class="face front">⚡ A hidden talent?</span><span class="face back">Still discovering this one!</span></button>
+        </div>
+
+        <div class="surprise-deck card rv">
+          <div class="surprise-copy">
+            <p class="eyebrow">A little something extra</p>
+            <h3>Unlock a random Saza fact</h3>
+            <p id="factText" aria-live="polite">Tap the button and let the website surprise you.</p>
+          </div>
+          <button class="btn gold" id="factButton" type="button">Surprise me ✨</button>
+        </div>
+
+        <div class="interactive-grid">
+          <article class="card quiz-card rv">
+            <p class="eyebrow">Mini challenge</p><h3>How well do you know me?</h3>
+            <p id="quizQuestion">1/3 · What is one of my favourite subjects?</p>
+            <div class="quiz-options" id="quizOptions">
+              <button type="button" data-answer="wrong">Mathematics</button>
+              <button type="button" data-answer="correct">History</button>
+              <button type="button" data-answer="wrong">Chemistry</button>
+            </div>
+            <p class="quiz-feedback" id="quizFeedback" aria-live="polite">Choose an answer to continue.</p>
+            <button class="again" id="quizRestart" type="button">Restart quiz</button>
+          </article>
+          <article class="card capsule-card rv">
+            <p class="eyebrow">A message across time</p><h3>Digital time capsule</h3>
+            <p>A little snapshot of the present version of me: still learning, still growing and looking forward to what comes next.</p>
+            <div class="countdown"><span id="countdown">Loading date…</span><small>until 1 January 2030</small></div>
+            <button class="btn gold" id="openLetter" type="button">Open my future letter</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="connect">
+      <div class="wrap">
+        <p class="eyebrow rv">The story continues elsewhere</p>
+        <h2 class="rv">Let’s <span class="gold-text">connect</span></h2>
+        <p class="lead rv">Find me around the internet, or send a message.</p>
+        <div class="links rv">
+<a href="https://www.linkedin.com/in/muhammad-sazaril-a35a453a2?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://www.instagram.com/sczvril" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+<a href="https://www.tiktok.com/@svzcril" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
+<a href="mailto:muhammadsazaril@gmail.com">Email ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="letterModal" role="dialog" aria-modal="true" aria-labelledby="letterHeading" hidden>
+    <div class="modal-panel">
+      <button class="modal-close" id="closeLetter" type="button" aria-label="Close letter">×</button>
+      <p class="eyebrow">To the future me</p>
+      <h2 id="letterHeading">Dear Sazaril,</h2>
+      <p>I hope you are still curious, still kind and still willing to learn. I hope you have achieved some of the goals you once wrote down, but I also hope you have discovered new dreams along the way.</p>
+      <p>Do not measure your whole journey by one result or one difficult chapter. Be proud of the effort, appreciate the people who helped you and remember to enjoy the present.</p>
+      <p class="letter-signoff">Keep becoming the person you want to be.<br><b>— Sazaril, today</b></p>
+    </div>
+  </div>
+
+  <div class="quick-tools" aria-label="Quick navigation tools">
+    <button class="quick-tool sitemap-launch" id="openSitemap" type="button" aria-haspopup="dialog" aria-controls="sitemapModal"><span aria-hidden="true">☷</span><span class="quick-label">Site map</span></button>
+    <button class="quick-tool theme-toggle" id="themeToggle" type="button" aria-label="Switch to night mode" title="Switch theme"><span aria-hidden="true">☾</span></button>
+    <button class="quick-tool back-top" id="backTop" type="button" aria-label="Back to top" title="Back to top"><span aria-hidden="true">↑</span></button>
+  </div>
+
+  <div class="sitemap-modal" id="sitemapModal" role="dialog" aria-modal="true" aria-labelledby="sitemapHeading" hidden>
+    <div class="sitemap-panel">
+      <div class="sitemap-topline"><div><p class="eyebrow">Find your way around</p><h2 id="sitemapHeading">Explore the <span class="gold-text">site map</span></h2></div><button class="modal-close" id="closeSitemap" type="button" aria-label="Close site map">×</button></div>
+      <p class="sitemap-intro">Choose a chapter and jump straight to it. There is more to discover than the first screen.</p>
+      <div class="sitemap-grid">
+        <a href="#top"><span>01</span><b>Welcome</b><small>The beginning of my story</small></a>
+        <a href="#about"><span>02</span><b>About me</b><small>A quick introduction</small></a>
+        <a href="#mood"><span>03</span><b>Mood corner</b><small>A thought for your day</small></a>
+        <a href="#experience"><span>04</span><b>My journey</b><small>Experience and involvement</small></a>
+        <a href="#goals"><span>05</span><b>Goals &amp; aspirations</b><small>Where I hope to go</small></a>
+        <a href="#skills"><span>06</span><b>Skills &amp; abilities</b><small>What I have been building</small></a>
+        <a href="#museum"><span>07</span><b>Personal museum</b><small>Little pieces of my story</small></a>
+        <a href="#gallery"><span>08</span><b>Memory gallery</b><small>Photos and moments</small></a>
+        <a href="#fun"><span>09</span><b>Fun corner</b><small>Quiz, cards and time capsule</small></a>
+        <a href="#connect"><span>10</span><b>Connect</b><small>Find me elsewhere</small></a>
+      </div>
+      <div class="sitemap-bottom"><span>TIP: You can also use the top navigation.</span><span>✦ Made to be explored</span></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© <span id="yr"></span> Muhammad Sazaril. A story still in progress.</p>
+    <p class="footer-credit">Designed with curiosity, memories and good vibes.</p>
+  </footer>
+
+  <script>
+  (function () {
+    "use strict";
+    var $ = function (id) { return document.getElementById(id); };
+
+    // A small surprise button with facts from my actual experiences
+    var sazaFacts = [
+      "History is one of my favourite subjects. I enjoy reading about the past.",
+      "I study Diploma in Information Management at UiTM Negeri Sembilan.",
+      "I have helped organise university esports activities, including a Tekken 8 event.",
+      "During my industrial training at ILD UiTM, I worked with documents, Excel data and event preparation.",
+      "Music is part of my everyday routine. 'You Right' is one of my favourite songs.",
+      "I have experience working in customer service as a Tealive team member.",
+      "I enjoy being involved in activities that let me communicate and work with different people."
+    ];
+    var lastFact = -1;
+    $("factButton").addEventListener("click", function () {
+      var nextFact = Math.floor(Math.random() * sazaFacts.length);
+      if (sazaFacts.length > 1 && nextFact === lastFact) nextFact = (nextFact + 1) % sazaFacts.length;
+      lastFact = nextFact;
+      $("factText").textContent = sazaFacts[nextFact];
+      $("factText").classList.remove("fact-pop");
+      void $("factText").offsetWidth;
+      $("factText").classList.add("fact-pop");
+    });
+
+    // Day / night theme switch
+    var themeToggle = $("themeToggle");
+    themeToggle.addEventListener("click", function () {
+      var night = document.body.classList.toggle("night-mode");
+      themeToggle.innerHTML = night ? '<span aria-hidden="true">☀</span>' : '<span aria-hidden="true">☾</span>';
+      themeToggle.setAttribute("aria-label", night ? "Switch to day mode" : "Switch to night mode");
+      themeToggle.title = night ? "Switch to day mode" : "Switch to night mode";
+    });
+
+    // Celebration burst for playful feedback
+    function celebrate() {
+      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      var symbols = ["✦", "✧", "★", "✺", "❋", "●"];
+      for (var i = 0; i < 26; i++) {
+        var bit = document.createElement("span");
+        bit.className = "confetti-bit";
+        bit.textContent = symbols[i % symbols.length];
+        bit.style.left = (8 + Math.random() * 84) + "vw";
+        bit.style.setProperty("--drift", ((Math.random() - .5) * 180) + "px");
+        bit.style.animationDelay = (Math.random() * .35) + "s";
+        document.body.appendChild(bit);
+        window.setTimeout(function (node) { node.remove(); }, 1900, bit);
+      }
+    }
+
+    // Scroll reveal and active navigation
+    if ("IntersectionObserver" in window) {
+      var reveal = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) { entry.target.classList.add("in-view"); reveal.unobserve(entry.target); }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll(".rv").forEach(function (el) { reveal.observe(el); });
+
+      var navLinks = Array.prototype.slice.call(document.querySelectorAll("nav a"));
+      var spy = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) navLinks.forEach(function (link) {
+            link.classList.toggle("on", link.getAttribute("href") === "#" + entry.target.id);
+          });
+        });
+      }, { rootMargin: "-40% 0px -50% 0px" });
+      document.querySelectorAll("header[id], main section[id]").forEach(function (section) { spy.observe(section); });
+    } else {
+      document.querySelectorAll(".rv").forEach(function (el) { el.classList.add("in-view"); });
+    }
+
+    // Hidden homepage message
+    $("secretTrigger").addEventListener("click", function () {
+      var message = $("secretMessage");
+      message.hidden = !message.hidden;
+      this.setAttribute("aria-expanded", String(!message.hidden));
+    });
+
+    // Mood corner
+    var quotes = {
+      happy: ["Happiness grows when we notice the little things.", "Keep making room for the things that bring you joy.", "A good moment is worth appreciating."],
+      calm: ["Take a breath. You do not have to rush every chapter.", "A little peace can make a big difference.", "Move at a pace that lets you enjoy the journey."],
+      tired: ["Rest is part of making progress.", "One small step is enough for today.", "You are allowed to pause and begin again."],
+      fire: ["Small steps can take you somewhere meaningful.", "Start where you are and keep learning.", "Consistency gives ambition a direction."],
+      down: ["Give yourself time. Every day does not have to feel the same.", "Be patient with the person you are becoming.", "A difficult moment does not define your whole story."]
+    };
+    var currentMood = null, quotePositions = {};
+    var moodButtons = Array.prototype.slice.call(document.querySelectorAll("#moods .chip"));
+    function showQuote(mood) {
+      var list = quotes[mood];
+      quotePositions[mood] = ((quotePositions[mood] === undefined ? -1 : quotePositions[mood]) + 1) % list.length;
+      var quote = $("quote");
+      quote.classList.add("out");
+      window.setTimeout(function () {
+        quote.textContent = "“" + list[quotePositions[mood]] + "”";
+        quote.classList.remove("out");
+      }, 180);
+    }
+    function chooseMood(mood) {
+      currentMood = mood;
+      moodButtons.forEach(function (button) { button.setAttribute("aria-pressed", String(button.dataset.m === mood)); });
+      showQuote(mood);
+      try { localStorage.setItem("sazarilMood", mood); } catch (error) {}
+    }
+    moodButtons.forEach(function (button) { button.addEventListener("click", function () { chooseMood(button.dataset.m); }); });
+    $("again").addEventListener("click", function () { if (currentMood) showQuote(currentMood); else chooseMood("happy"); });
+    try {
+      var savedMood = localStorage.getItem("sazarilMood");
+      if (savedMood && quotes[savedMood]) chooseMood(savedMood);
+    } catch (error) {}
+
+    // Personal museum
+    document.querySelectorAll(".museum-object").forEach(function (button) {
+      button.addEventListener("click", function () {
+        $("museumTitle").textContent = this.dataset.title;
+        $("museumText").textContent = this.dataset.story;
+        document.querySelectorAll(".museum-object").forEach(function (item) { item.classList.toggle("selected", item === button); });
+      });
+    });
+
+    // Gallery: selected photos are stored locally in this browser using IndexedDB
+    var stage = $("stage"), dots = $("dots"), note = $("note");
+    var previous = stage.querySelector(".prev"), next = stage.querySelector(".next");
+    var photos = [], current = 0, timer = null, dbAvailable = true;
+    function slideElements() { return Array.prototype.slice.call(stage.querySelectorAll(".slide")); }
+    function goTo(index) {
+      var slides = slideElements();
+      if (!slides.length) return;
+      slides[current].classList.remove("on");
+      if (dots.children[current]) dots.children[current].classList.remove("on");
+      current = (index + slides.length) % slides.length;
+      slides[current].classList.add("on");
+      if (dots.children[current]) dots.children[current].classList.add("on");
+    }
+    function restartGallery() {
+      window.clearInterval(timer);
+      if (photos.length > 1) timer = window.setInterval(function () { goTo(current + 1); }, 4200);
+    }
+    function renderGallery() {
+      slideElements().forEach(function (slide) { slide.remove(); });
+      dots.innerHTML = "";
+      current = 0;
+      var list = photos.length ? photos : [null];
+      list.forEach(function (source, index) {
+        var slide = document.createElement("div");
+        slide.className = "slide" + (index === 0 ? " on" : "");
+        if (source) {
+          var image = document.createElement("img");
+          image.src = source;
+          image.alt = "Personal gallery photograph " + (index + 1);
+          slide.appendChild(image);
+        } else {
+          slide.style.setProperty("--g", "linear-gradient(135deg,#bfe2f7,#fff3dc)");
+          var placeholder = document.createElement("div");
+          placeholder.className = "gallery-placeholder";
+          placeholder.innerHTML = "<strong>🖼️</strong><span>Your memories go here</span>";
+          slide.appendChild(placeholder);
+        }
+        stage.insertBefore(slide, previous);
+        var dot = document.createElement("button");
+        dot.type = "button";
+        dot.setAttribute("aria-label", "Go to photo " + (index + 1));
+        if (index === 0) dot.className = "on";
+        dot.addEventListener("click", function () { goTo(index); restartGallery(); });
+        dots.appendChild(dot);
+      });
+      var multiple = photos.length > 1;
+      previous.hidden = next.hidden = !multiple;
+      dots.hidden = !multiple;
+      restartGallery();
+    }
+    function openDatabase(callback) {
+      if (!("indexedDB" in window)) { dbAvailable = false; callback(null); return; }
+      try {
+        var request = indexedDB.open("sazaril-personal-site", 1);
+        request.onupgradeneeded = function () { request.result.createObjectStore("gallery"); };
+        request.onsuccess = function () { callback(request.result); };
+        request.onerror = function () { dbAvailable = false; callback(null); };
+      } catch (error) { dbAvailable = false; callback(null); }
+    }
+    function savePhotos() {
+      openDatabase(function (database) {
+        if (!database) return;
+        try {
+          var transaction = database.transaction("gallery", "readwrite");
+          transaction.objectStore("gallery").put(photos, "photos");
+        } catch (error) { note.textContent = "Photos are visible now but could not be saved in this browser."; }
+      });
+    }
+    function loadPhotos(callback) {
+      openDatabase(function (database) {
+        if (!database) { callback([]); return; }
+        try {
+          var request = database.transaction("gallery", "readonly").objectStore("gallery").get("photos");
+          request.onsuccess = function () { callback(request.result || []); };
+          request.onerror = function () { callback([]); };
+        } catch (error) { callback([]); }
+      });
+    }
+    function compressImage(file) {
+      return new Promise(function (resolve) {
+        var objectUrl = URL.createObjectURL(file), image = new Image();
+        image.onload = function () {
+          var scale = Math.min(1, 1500 / Math.max(image.width, image.height));
+          var canvas = document.createElement("canvas");
+          canvas.width = Math.round(image.width * scale);
+          canvas.height = Math.round(image.height * scale);
+          var context = canvas.getContext("2d");
+          context.drawImage(image, 0, 0, canvas.width, canvas.height);
+          URL.revokeObjectURL(objectUrl);
+          resolve(canvas.toDataURL("image/jpeg", 0.82));
+        };
+        image.onerror = function () { URL.revokeObjectURL(objectUrl); resolve(null); };
+        image.src = objectUrl;
+      });
+    }
+    $("add").addEventListener("click", function () { $("pick").click(); });
+    $("pick").addEventListener("change", function (event) {
+      var selected = Array.prototype.slice.call(event.target.files);
+      if (!selected.length) return;
+      note.textContent = "Preparing your photographs…";
+      Promise.all(selected.map(compressImage)).then(function (results) {
+        var failed = 0;
+        results.forEach(function (result) { if (result) photos.push(result); else failed++; });
+        savePhotos();
+        renderGallery();
+        note.textContent = failed ? failed + " image(s) could not be loaded. Please use JPG, PNG or WebP." : (dbAvailable ? "Your photos have been added and saved in this browser." : "Photos added for this visit. Browser storage is unavailable.");
+        event.target.value = "";
+      });
+    });
+    $("clear").addEventListener("click", function () {
+      if (!photos.length) { note.textContent = "There are no photos to remove."; return; }
+      if (window.confirm("Remove every photo from this gallery on this browser?")) {
+        photos = [];
+        openDatabase(function (database) {
+          if (database) {
+            try { database.transaction("gallery", "readwrite").objectStore("gallery").delete("photos"); } catch (error) {}
+          }
+        });
+        renderGallery();
+        note.textContent = "Your gallery has been cleared.";
+      }
+    });
+    previous.addEventListener("click", function () { goTo(current - 1); restartGallery(); });
+    next.addEventListener("click", function () { goTo(current + 1); restartGallery(); });
+    stage.addEventListener("mouseenter", function () { window.clearInterval(timer); });
+    stage.addEventListener("mouseleave", restartGallery);
+    var touchStartX = null;
+    stage.addEventListener("touchstart", function (event) { touchStartX = event.touches[0].clientX; }, { passive: true });
+    stage.addEventListener("touchend", function (event) {
+      if (touchStartX === null) return;
+      var distance = event.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(distance) > 45 && photos.length > 1) { goTo(current + (distance < 0 ? 1 : -1)); restartGallery(); }
+      touchStartX = null;
+    }, { passive: true });
+    renderGallery();
+    loadPhotos(function (saved) { if (saved.length) { photos = saved; renderGallery(); } });
+
+    // Flip cards
+    document.querySelectorAll(".flip").forEach(function (card) {
+      card.addEventListener("click", function () {
+        var flipped = this.classList.toggle("on");
+        this.setAttribute("aria-expanded", String(flipped));
+      });
+    });
+
+    // Three-question personal quiz
+    var quiz = [
+      { question: "1/3 · What is one of my favourite subjects?", options: ["Mathematics", "History", "Chemistry"], answer: 1, fact: "History is one of my favourite subjects because I enjoy reading about the past." },
+      { question: "2/3 · Which university am I studying at?", options: ["UiTM", "UM", "UKM"], answer: 0, fact: "I am pursuing my diploma at Universiti Teknologi MARA (UiTM)." },
+      { question: "3/3 · What is one area I have experience in?", options: ["Event management", "Aircraft engineering", "Marine biology"], answer: 0, fact: "I have gained experience through university events and student involvement." }
+    ];
+    var quizIndex = 0, quizScore = 0, quizLocked = false;
+    function renderQuestion() {
+      quizLocked = false;
+      var item = quiz[quizIndex];
+      $("quizQuestion").textContent = item.question;
+      $("quizFeedback").textContent = "Choose an answer to continue.";
+      var options = $("quizOptions");
+      options.innerHTML = "";
+      item.options.forEach(function (option, index) {
+        var button = document.createElement("button");
+        button.type = "button";
+        button.textContent = option;
+        button.addEventListener("click", function () {
+          if (quizLocked) return;
+          quizLocked = true;
+          var correct = index === item.answer;
+          if (correct) quizScore++;
+          $("quizFeedback").textContent = (correct ? "Correct! " : "Not quite. ") + item.fact;
+          Array.prototype.slice.call(options.children).forEach(function (choice, choiceIndex) {
+            choice.disabled = true;
+            if (choiceIndex === item.answer) choice.classList.add("correct");
+            else if (choiceIndex === index) choice.classList.add("incorrect");
+          });
+          var continueButton = document.createElement("button");
+          continueButton.type = "button";
+          continueButton.className = "quiz-next";
+          continueButton.textContent = quizIndex === quiz.length - 1 ? "See my result" : "Next question →";
+          continueButton.addEventListener("click", function () {
+            quizIndex++;
+            if (quizIndex < quiz.length) renderQuestion();
+            else showQuizResult();
+          });
+          options.appendChild(continueButton);
+        });
+        options.appendChild(button);
+      });
+    }
+    function showQuizResult() {
+      $("quizQuestion").textContent = "You scored " + quizScore + " out of " + quiz.length + "!";
+      celebrate();
+      $("quizOptions").innerHTML = "";
+      $("quizFeedback").textContent = quizScore === 3 ? "You know me really well. Thanks for exploring my page!" : "Thanks for playing! Explore the rest of the page to discover more about me.";
+    }
+    $("quizRestart").addEventListener("click", function () { quizIndex = 0; quizScore = 0; renderQuestion(); });
+    renderQuestion();
+
+    // Future letter modal
+    var modal = $("letterModal"), lastFocused = null;
+    function openLetter() {
+      lastFocused = document.activeElement;
+      modal.hidden = false;
+      $("closeLetter").focus();
+      document.body.classList.add("modal-open");
+    }
+    function closeLetter() {
+      modal.hidden = true;
+      document.body.classList.remove("modal-open");
+      if (lastFocused) lastFocused.focus();
+    }
+    $("openLetter").addEventListener("click", openLetter);
+    $("closeLetter").addEventListener("click", closeLetter);
+    modal.addEventListener("click", function (event) { if (event.target === modal) closeLetter(); });
+    document.addEventListener("keydown", function (event) { if (event.key === "Escape" && !modal.hidden) closeLetter(); });
+
+    // Countdown to 1 January 2030
+    function updateCountdown() {
+      var target = new Date("2030-01-01T00:00:00+08:00").getTime();
+      var difference = target - Date.now();
+      if (difference <= 0) { $("countdown").textContent = "The future is here!"; return; }
+      var days = Math.floor(difference / 86400000);
+      var hours = Math.floor((difference % 86400000) / 3600000);
+      $("countdown").textContent = days.toLocaleString() + " days, " + hours + " hours";
+    }
+    updateCountdown();
+    window.setInterval(updateCountdown, 60000);
+
+    // Site map modal and quick navigation
+    var sitemap = $("sitemapModal"), sitemapLastFocus = null;
+    function openSitemap() { sitemapLastFocus = document.activeElement; sitemap.hidden = false; document.body.classList.add("modal-open"); $("closeSitemap").focus(); }
+    function closeSitemap() { sitemap.hidden = true; document.body.classList.remove("modal-open"); if (sitemapLastFocus) sitemapLastFocus.focus(); }
+    $("openSitemap").addEventListener("click", openSitemap);
+    $("closeSitemap").addEventListener("click", closeSitemap);
+    sitemap.addEventListener("click", function (event) { if (event.target === sitemap) closeSitemap(); if (event.target.closest("a")) closeSitemap(); });
+    document.addEventListener("keydown", function (event) { if (event.key === "Escape" && !sitemap.hidden) closeSitemap(); });
+
+    // Back-to-top button and reading progress
+    var progress = $("scrollProgress"), backTop = $("backTop");
+    function updatePageProgress() { var scrollable = document.documentElement.scrollHeight - window.innerHeight; var amount = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0; progress.style.width = amount + "%"; backTop.classList.toggle("visible", window.scrollY > 520); }
+    window.addEventListener("scroll", updatePageProgress, { passive: true }); window.addEventListener("resize", updatePageProgress); updatePageProgress();
+    backTop.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
+
+    // Subtle button ripple feedback
+    document.querySelectorAll(".btn, .again, .chip, .quick-tool").forEach(function (button) {
+      button.addEventListener("pointerdown", function (event) { var rect = button.getBoundingClientRect(); button.style.setProperty("--ripple-x", (event.clientX - rect.left) + "px"); button.style.setProperty("--ripple-y", (event.clientY - rect.top) + "px"); button.classList.remove("ripple"); void button.offsetWidth; button.classList.add("ripple"); });
+    });
+
+    $("yr").textContent = new Date().getFullYear();
+  })();
+  </script>
+  <script src="extras.js"></script>
+</body>
+</html>
